@@ -1,5 +1,8 @@
 # demo-tt16bits
 
+[![Made with Janus](https://img.shields.io/badge/Sega_Saturn-made_with_Janus-2b4c9b)](https://github.com/cheviman/saturn-fullset)
+[![Tested on chevoz](https://img.shields.io/badge/tested_on-chevoz-e07a1f)](https://github.com/cheviman/saturn-chevoz)
+
 A short chase in 3D for the Sega Saturn: Sonic and Tails seen from behind, on a raised road over the sea, after a raider that drops bombs. It is a
 small fan demo inspired by the special stage of [Noah Copeland](https://x.com/NoahNCopeland)'s Sonic Triple Trouble 16-Bit, made to see what one
 like it would be on the console. **Nothing of his game is in it, and he has no part in it**: the course, the rules, the pictures and the raider are
